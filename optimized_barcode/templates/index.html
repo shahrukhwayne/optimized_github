@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Barcode Generator</title>
+</head>
+
+<body>
+
+<h2>Generate PDFs</h2>
+
+<form action="/download" method="post" enctype="multipart/form-data">
+
+<input type="file" name="file" required>
+
+<button type="submit">Generate ZIP</button>
+
+</form>
+
+{% if preview %}
+
+<h3>Preview</h3>
+
+<img src="{{ preview }}" width="400">
+
+<p>{{ sku }}</p>
+<p>{{ title }}</p>
+
+{% endif %}
+
+</body>
+</html>
